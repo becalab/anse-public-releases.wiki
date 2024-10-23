@@ -1,1 +1,1 @@
-[[Contributors]] | [[Preface of the ANSE Handbook]]
+[[Contributors]]
