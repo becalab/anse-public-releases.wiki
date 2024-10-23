@@ -1,1 +1,1 @@
-[[Acknowledgements]] [[Preface of the ANSE Handbook]]
+[[Acknowledgements]] | [[Preface of the ANSE Handbook]]
