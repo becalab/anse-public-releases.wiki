@@ -30,14 +30,14 @@ An event process causes carbon to flow from one pool to another. During the tran
 An ANSE event defines aggregate properties for a particular event process, including the location at which the flow is managed, the timesteps in which the flow is active in a simulation, and any maximum or target values of carbon mass for each timestep.
 Each event is accompanied by a set of transfer actions that describe the source pool and the destination pool. For example, if a user creates a event process to represent lumber manufacturing, then the process event and transfer actions might instruct the ANSE system to remove carbon from a logs pool and transfer specified proportions of the carbon to lumber, pulp chips, and hog fuel pools (see Figure 1-1).
 
-<img width="533" alt="image" src="https://github.com/user-attachments/assets/4b2f3aa7-6952-46a8-b18c-7996fe5a74de">
+<img width="225" alt="image" src="https://github.com/user-attachments/assets/4b2f3aa7-6952-46a8-b18c-7996fe5a74de">
 
 **Figure 1-1**.
 A user-defined ANSE flow diagram. The lumber manufacturing event (yellow box) is at the core of the flow and defines its aggregate properties. Blue circles show source and destination pools of carbon mass. Transfer action specifies how carbon moves from one carbon pool to another, shown as directed arrows. Output transfers show the proportions into which the source carbon mass is split, and the resulting three physical states for the transferred carbon.
 
 Figure 1-2 displays an example of a model with two event processes. A carbon mass object (or a portion thereof) can transfer through some or all flows during a single timestep. Implicit dependencies in the model definition file determine the order in which multiple event processes are processed. Each process can run a maximum of once every timestep. 
  
-<img width="533" alt="image" src="https://github.com/user-attachments/assets/41de3716-36fd-47f7-86e1-734fe5136da6">
+<img width="225" alt="image" src="https://github.com/user-attachments/assets/41de3716-36fd-47f7-86e1-734fe5136da6">
 
 **Figure 1-2**. 
 Two event processes linked together in a model. Within a given timestep, the Recycling and Disposal process runs first because its source pool is independent of other processes.
