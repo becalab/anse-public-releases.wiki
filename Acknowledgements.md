@@ -1,3 +1,20 @@
-Authors of the ANSE Handbook First Edition for ANSE 1.0: Michael Magnan, Sheng H. Xie, Mark Hafer, Carolyn Smyth, Sam Evans, Qingshi Tu, Stephen Kull, Werner A. Kurz, and Dominik Roeser
+Authors of the ANSE Handbook (First Edition for ANSE 1.0): 
+Michael Magnan
+Sheng H. Xie
+Mark Hafer
+Carolyn Smyth
+Sam Evans 
+Qingshi Tu
+Stephen Kull
+Werner A. Kurz
+Dominik Roeser
 
-The development of the software system benefited significantly from the technical and professional assistance offered by David Stewart, Darron Harrison, Dan Cormier, and Jonathon Loubert. We extend special thanks to Susan Bannerman and Jodie Krakowski for their suggestions on an earlier version of this document. 
+Software Engineers:
+David Stewart
+Darron Harrison
+Dan Cormier
+Jonathon Loubert 
+
+Previous Editors:
+Susan Bannerman
+Jodie Krakowski
