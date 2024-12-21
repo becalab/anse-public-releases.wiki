@@ -153,26 +153,6 @@ REM
 REM		batch_inserts	Whether or not simulation results should be written (to database) as 'batch' inserts. If set to 'false', simulation results inserts will be done 
 REM				one-by-one, slowing down simulation run times. This parameter is mainly for developer debugging purposes. Default is 'true'.
 REM
-REM
-REM	====================================================================
-REM	Non-simulation Command-line parameters for ANSE_Simulator.exe
-REM	====================================================================
-REM
-REM	(NOTE: simulation command-line parameters may not be combined with non-simulation command-line parameters)
-REM
-REM	USAGE:
-REM	ANSE_Simulator.exe [list_dbs][list_models_for_db=db_name] 		
-REM
-REM	MANDATORY PARAMETERS
-REM		n/a
-REM			
-REM	OPTIONAL PARAMETERS
-REM (Note that only one of the following parameters may be specified)
-REM
-REM		list_dbs	Given the connection settings in the config file, lists all available databases. 
-REM
-REM		list_models_for_db	Given the name of a database, lists all ANSE models (ie: schemas) within that database
-REM
 REM	====================================================================
 REM	SAMPLE COMMAND LINES
 REM	====================================================================
