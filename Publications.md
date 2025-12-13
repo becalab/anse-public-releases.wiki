@@ -1,6 +1,6 @@
 Xie SH, Kurz WA, Smyth C, Xu Z, Roeser D. 2024. Forest Products Circular Economy in an Export-focused Jurisdiction: Can it fill the emission reduction gap? Cleaner and Circular Bioeconomy. https://doi.org/10.1016/j.clcb.2024.100096. Accessed 2024-07-24.
 
-Magnan M, Xie SH, Hafer M, Smyth C, Evans S, Qingshi Tu, Stephen Kull, Werner A. Kurz, Dominik Roeser. 2024. ANSE Handbook. Information Report BC-X-462. Victoria, BC, Canada: Natural Resources Canada, Canadian Forest Service, Pacific Forestry Centre.
+Magnan M, Xie SH, Hafer M, Smyth C, Evans S, Tu Q, Kull S, Kurz WA, Roeser D. 2024. ANSE Handbook. Information Report BC-X-462. Victoria, BC, Canada: Natural Resources Canada, Canadian Forest Service, Pacific Forestry Centre. https://doi.org/10.4095/st000033.
 
 Papa CC, DeLyser K, Clay K, Gadoth-Goodman D, Cooper L, Kurz WA, Magnan M, Ontl T. 2023. Modeling climate-smart forest management and wood use for climate mitigation potential in Maryland and Pennsylvania. Frontiers in Forests and Global Change. https://doi.org/10.3389/ffgc.2023.1259010. Accessed 2024-04-02.
 
