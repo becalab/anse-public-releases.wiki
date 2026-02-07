@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Simulation-Pipeline.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Simulation-Pipeline"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Simulation-Pipeline.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for _Sidebar"
+              "title": "Backlinks for Simulation-Pipeline"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Simulation-Pipeline.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from _Sidebar"
+              "title": "Outgoing links from Simulation-Pipeline"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Simulation-Pipeline.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _Sidebar"
+              "title": "Outline of Simulation-Pipeline"
             }
           },
           {
@@ -196,8 +196,9 @@
   },
   "active": "4d27ca2e64415ed8",
   "lastOpenFiles": [
-    "_Footer.md",
+    "Screenshot 2026-02-07 at 09.02.36.png",
     "_Sidebar.md",
+    "_Footer.md",
     "Home.md",
     "Contributors.md"
   ]

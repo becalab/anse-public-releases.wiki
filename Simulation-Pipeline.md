@@ -1,6 +1,8 @@
 # Pipeline
 ![anse-pipeline 001](https://github.com/user-attachments/assets/420fdc8d-3c42-4842-8ffb-397d1e375eec)
 
+# Graphic User Interface (GUI)
+![[Screenshot 2026-02-07 at 09.02.36.png]]
 # Command Line Interface (CLI)
 > 📌 **Reminder**: For `./anse-importer` and `./anse-simulator`, `model=` must use underscore `_` (e.g., `model=hello_world`), hyphen `-`, space or other special characters are not allowed, because postgreSQL schemas and SQLite file names does now allow hyphen or space.
 
