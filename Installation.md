@@ -6,7 +6,7 @@
 3. ANSE is portable, no installation is required.
     - Users may need to adjust the Windows security settings to allow the app to launch. In most cases, admin rights are not required. 
     - For MacOS, open the terminal and `cd` to the directory that the files are unzipped to and `sign`:
-```
-cd [your username]/[the folder where anse and anse-studio.app are stored]
-codesign -f -s - anse-converter anse-importer anse-simulator anse-studio.app
-```
+ ```
+ cd [your username]/[the folder where anse and anse-studio.app are stored]
+ codesign -f -s - anse-converter anse-importer anse-simulator anse-studio.app
+ ```
