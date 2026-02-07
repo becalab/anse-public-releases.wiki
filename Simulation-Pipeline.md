@@ -1,4 +1,4 @@
-****# Pipeline
+# Pipeline
 ![anse-pipeline 001](https://github.com/user-attachments/assets/420fdc8d-3c42-4842-8ffb-397d1e375eec)
 
 Most user will build their models using spreadsheets (e.g., MS Excel), but advanced users may choose to use flat files (.anse) or manipulate the database file directly (.db).
