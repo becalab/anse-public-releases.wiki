@@ -8,5 +8,7 @@ The ANSE engine therefore has three tools: a `Converter` (that can convert .xlsx
 
 ![](engine%20page.png)
 
+<!--
 # Command Line Interface (CLI)
 > 📌 
+-->
