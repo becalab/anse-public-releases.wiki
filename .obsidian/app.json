@@ -1,5 +1,5 @@
 {
-  "useMarkdownLinks": false,
-  "newLinkFormat": "absolute",
+  "useMarkdownLinks": true,
+  "newLinkFormat": "shortest",
   "alwaysUpdateLinks": true
 }
