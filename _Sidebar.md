@@ -1,4 +1,5 @@
 **Introduction**
 + [[What is ANSE|Home]]
-+ [[The Basics]]
++ [[Installation]]
+<!-- + [[The Basics] -->]
 + [[Simulation Pipeline]]
