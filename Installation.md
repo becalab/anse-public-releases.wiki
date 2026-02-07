@@ -1,8 +1,9 @@
 + The [latest version](https://github.com/becalab/anse-public-releases/releases/latest) of ANSE can be downloaded from the [Release](https://github.com/becalab/anse-public-releases/releases) page.
     + Download the version for your Operating System under `Assets` section (e.g., if windows, `anse-public-release-win-x64.zip`).
 + Unzip the files into a **local** directory. 
-+ Avoid `spaces` in the directory path
-+ Avoid Unzipping into a cloud-synced folder such as OneDrive, iCloud or Google Drive.
+    + Avoid `spaces` in the directory path
+    + Avoid Unzipping into a cloud-synced folder such as OneDrive, iCloud or Google Drive.
++ ANSE is portable, no installation is required.
 
 Users may need to adjust the Windows security settings to allow the app to launch. In most cases, admin rights are not required. 
 
