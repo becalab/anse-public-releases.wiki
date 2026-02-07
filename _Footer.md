@@ -1,1 +1,1 @@
-[[Contributors]]  |  [[Publications]]
+[[Publications]] | [[Contributors]] | 
