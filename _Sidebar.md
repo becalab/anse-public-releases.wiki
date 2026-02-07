@@ -1,9 +1,7 @@
-[[What is ANSE|Home]]
++ [[What is ANSE|Home]]
++ [[The Basics]]
++ [[Simulation Pipeline]]
 
-[[The Basics]]
 
-[[Simulation Pipeline]]
-
-[[Publications]]
-
-[[Contributors]]
++ [[Publications]]
++ [[Contributors]]
