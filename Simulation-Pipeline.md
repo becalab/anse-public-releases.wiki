@@ -6,6 +6,7 @@ Most user will build their models using spreadsheets (e.g., MS Excel), but advan
 The ANSE engine therefore has three tools: a `Converter` (that can convert .xlsx to .anse), an `Importer` (that can import .anse into the .db), and a `Simulator` (that fires up the simulation over a user-defined time duration). User may choose to run these tools individually or in a chain.
 # Graphic User Interface (GUI)
 
+In ANSE Studio, the engine page has toggles that allows users to control which tool to execute.
 ![](engine%20page.png)
 
 <!--
