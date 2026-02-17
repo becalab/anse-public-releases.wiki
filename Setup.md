@@ -10,7 +10,7 @@ Double click `anse-studio`. On Windows, opening the application for the first ti
 
 Once `anse-studio`'s window shows up, click on Open Workspace and select a model folder (any demo model should work).
 
-Click on the `gear icon` located on the bottom left of the application window to open settings tab.
+Click on the `gear icon` located on the bottom left of the application window to open the `settings` tab.
 
 ![](settings.png)
-Then select the `folder` icon on the right of the `scripts directory path` and point to the folder where anse applications are.
+Then select the `folder` icon on the right of the `scripts directory path` and point to the folder where the ANSE executables are stored.
