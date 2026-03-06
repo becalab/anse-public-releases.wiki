@@ -6,7 +6,9 @@ cd [username]/[the-folder-where-anse-executables-are-stored]
 codesign -f -s - anse-converter anse-importer anse-simulator anse-studio.app
 ```
 or try removing from quarantine
-`xattr -r -d com.apple.quarantine anse-converter anse-importer anse-simulator anse-studio.app`
+```
+xattr -r -d com.apple.quarantine anse-converter anse-importer anse-simulator anse-studio.app
+```
 
 ---
 Double click `anse-studio`. On Windows, opening the application for the first time may take slightly longer than usual.
