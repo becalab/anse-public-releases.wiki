@@ -10,7 +10,7 @@
     cd [username]/[the-folder-where-anse-executables-are-stored]
     codesign -f -s - anse-converter anse-importer anse-simulator anse-studio.app
     ```
-or try removing from quarantine
-```
-xattr -r -d com.apple.quarantine anse-converter anse-importer anse-simulator anse-studio.app
-```
+    or try removing from quarantine
+    ```
+    xattr -r -d com.apple.quarantine anse-converter anse-importer anse-simulator anse-studio.app
+    ```
