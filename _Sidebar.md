@@ -4,5 +4,6 @@
 + [[Setup]]
 + [[Simulation Pipeline]]
 + [[Data Explorer]]
++ [[Common Issues and Solutions]]
 
 <!-- + [[The Basics] -->
